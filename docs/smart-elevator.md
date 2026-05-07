@@ -1,4 +1,4 @@
-# Elevator Control System – ER Diagram
+# Smart Elevator – ER Diagram
 
 ## Entities
 
@@ -30,7 +30,7 @@
 
 ## Short Explanation
 
-This ER diagram models an Elevator Control System designed to manage elevator operations in a multi-floor building. It defines the relationship between buildings, floors, and elevators, along with how elevators serve specific floors through mapping.
+This ER diagram models an Smart Elevator System designed to manage elevator operations in a multi-floor building. It defines the relationship between buildings, floors, and elevators, along with how elevators serve specific floors through mapping.
 
 When a user places a request from a floor, it is recorded in the `Floor_Request` entity and assigned to an available elevator via `Ride_Assignment`. Completed trips are stored in `Ride_Log` for tracking and analysis.
 
